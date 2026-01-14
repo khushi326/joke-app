@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  text-align: center;
+}
+
+h1{
+  margin: 2rem;
+}
+button{
+  width: 8rem;
+  height: 3rem;
+  font-size: 1.3rem;
+  border-radius: 0.3rem;
+  color: rgb(0, 3, 3);
+  background-color: rgb(156, 164, 164);
+}
